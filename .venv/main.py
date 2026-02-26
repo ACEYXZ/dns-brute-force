@@ -1,6 +1,5 @@
-import dns.resolver
 import sys
-
+import dns.resolve
 resolver = dns.resolver.Resolver()
 
 try:
